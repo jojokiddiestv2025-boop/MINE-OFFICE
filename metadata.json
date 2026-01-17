@@ -1,0 +1,5 @@
+{
+  "name": "Mine Office",
+  "description": "An intelligent, Excel-like salary management application for businesses, featuring automatic staff data generation and payroll insights.",
+  "requestFramePermissions": []
+}
